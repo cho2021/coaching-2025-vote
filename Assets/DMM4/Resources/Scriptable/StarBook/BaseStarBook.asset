@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fb8aea9c2ceac04ca3d8b5146be5984, type: 3}
+  m_Name: BaseStarBook
+  m_EditorClassIdentifier: 
+  starBookName:
+    currentCryptoKey: 
+    hiddenValue: 
+    cryptoKey: ae005300b900fc001300a0003800
+    hiddenChars: 
+    fakeValue: 
+    fakeValueActive: 0
+    inited: 1
+  icon: {fileID: 0}
+  starBookId:
+    currentCryptoKey: 1885124274
+    hiddenValue: 1885124274
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  equipCharaId:
+    currentCryptoKey: 1264427010
+    hiddenValue: 1264427010
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  hpFactor:
+    currentCryptoKey: 1600513099
+    hiddenValue: 1600513099
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  energyFactor:
+    currentCryptoKey: 1335452146
+    hiddenValue: 1335452146
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  energyRecoveryFactor:
+    currentCryptoKey: 1750778464
+    hiddenValue: 1750778464
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  attackFactor:
+    currentCryptoKey: 2111747745
+    hiddenValue: 2111747745
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  defenceFactor:
+    currentCryptoKey: 1631895570
+    hiddenValue: 1631895570
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  attributeMasterFactor:
+    currentCryptoKey: 1161487064
+    hiddenValue: 1161487064
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  criticalFactor:
+    currentCryptoKey: 1964626454
+    hiddenValue: 1964626454
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  speedFactor:
+    currentCryptoKey: 1927052871
+    hiddenValue: 1927052871
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1

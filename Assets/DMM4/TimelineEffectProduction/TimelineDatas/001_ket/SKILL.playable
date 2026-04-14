@@ -1,0 +1,2018 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8539741096706777648
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 0
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/82
+    controlParamater:
+      Position: {x: 0, y: 50000, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 0, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 0
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs: []
+--- !u!114 &-8258025702219922164
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eb8941435b67724aaa61f297429434a, type: 3}
+  m_Name: Ui Control Track
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 0
+    m_ClipIn: 0
+    m_Asset: {fileID: 4728883219058520695}
+    m_Duration: 1.2
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -8258025702219922164}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: UiControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-7528498817893773217
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 1
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/111
+    controlParamater:
+      Position: {x: -2.3, y: 3.6, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 3.2, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 2
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs:
+    - {fileID: 0}
+--- !u!114 &-7493232545173529037
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 463c227976a9a064d9926689a4ddd735, type: 3}
+  m_Name: Reaction Control Track
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 2.5500000000000016
+    m_ClipIn: 0
+    m_Asset: {fileID: -4521870170846725305}
+    m_Duration: 0.4999999999999982
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -7493232545173529037}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: ReactionControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-7093268573999162518
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 0
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/100
+    controlParamater:
+      Position: {x: 0, y: 50000, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 0, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 0
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs: []
+--- !u!114 &-7048294844361664556
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 816a882b9e9d7284eba969257fab832c, type: 3}
+  m_Name: SpineControlClip
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    animationName: 3
+    execAnimationLoop: 0
+    afterAnimationName: 1
+    execAfterAnimationLoop: 1
+    moveTargetType: 0
+    FlipX: 0
+--- !u!114 &-6928494127754663200
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 0
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/70
+    controlParamater:
+      Position: {x: 0, y: 50000, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 3.2, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 0
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs: []
+--- !u!114 &-5869332329219465802
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b7f64b788d5bc478301e5c8d19dc10, type: 3}
+  m_Name: Spine Bone Control Track (6)
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 1.6499999999999995
+    m_ClipIn: 0
+    m_Asset: {fileID: -3892215631388371015}
+    m_Duration: 1.5166666666666684
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -5869332329219465802}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-5133483710848145212
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b7f64b788d5bc478301e5c8d19dc10, type: 3}
+  m_Name: Spine Bone Control Track (5)
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 1.6499999999999995
+    m_ClipIn: 0
+    m_Asset: {fileID: -7093268573999162518}
+    m_Duration: 1.5166666666666684
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -5133483710848145212}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-4593923461595529241
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 1
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/123
+    controlParamater:
+      Position: {x: 0, y: 1, z: -0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 3.2, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 2
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs:
+    - {fileID: 0}
+--- !u!114 &-4521870170846725305
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25ad623c556c95a47852e8ec7d9f5a37, type: 3}
+  m_Name: ReactionControlClip
+  m_EditorClassIdentifier: 
+  template:
+    PlayId: 0
+    targetType: 1
+    TargetIndex: 0
+    generateType: 0
+--- !u!114 &-3968161337572750009
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 0
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/96
+    controlParamater:
+      Position: {x: 0, y: 50000, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 0, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 0
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs: []
+--- !u!114 &-3934383211292535031
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 960f405874859374b8da52b9efbc18f8, type: 3}
+  m_Name: ObjectControlClip
+  m_EditorClassIdentifier: 
+  template:
+    gameObject: {fileID: 1553327564893038, guid: 8b585bd4793e2404c9ce7e3770159d4b, type: 3}
+    targetType: 0
+    TargetIndex: 0
+    generateType: 0
+    objectPosition: 1
+    controlParamater:
+      Position: {x: 0, y: 0, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 0, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+      GridFlag: 0
+      FixFlag: 0
+      GridPosition:
+        x: 0
+        y: 0
+        target: 0
+    controlType: 0
+    gridObjects: []
+    move: {x: 0, y: 1.15, z: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    sizeX: 1
+    sizeY: 1
+    isEnemy: 0
+--- !u!114 &-3892215631388371015
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 0
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/99
+    controlParamater:
+      Position: {x: 0, y: 50000, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 0, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 0
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs: []
+--- !u!114 &-3373716950343267774
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12f042c13b108c542ac82e6f52bbc8c3, type: 3}
+  m_Name: Spine Control Track
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 1.2
+    m_ClipIn: 0
+    m_Asset: {fileID: -7048294844361664556}
+    m_Duration: 1.7833333333333325
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -3373716950343267774}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineControlClip
+  - m_Version: 1
+    m_Start: 0
+    m_ClipIn: 0
+    m_Asset: {fileID: 7561664485319263058}
+    m_Duration: 1.2
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -3373716950343267774}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-2910334974608680119
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b7f64b788d5bc478301e5c8d19dc10, type: 3}
+  m_Name: Spine Bone Control Track
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 2.2
+    m_ClipIn: 0
+    m_Asset: {fileID: 6269258565274218225}
+    m_Duration: 0.43333333333333046
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -2910334974608680119}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  - m_Version: 1
+    m_Start: 2.6333333333333306
+    m_ClipIn: 0
+    m_Asset: {fileID: -6928494127754663200}
+    m_Duration: 0.4166666666666692
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -2910334974608680119}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-2886270208831613708
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad23cba65a1ba9249a6571f35eaff48c, type: 3}
+  m_Name: Object Control Track
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 2.6333333333333306
+    m_ClipIn: 0
+    m_Asset: {fileID: -3934383211292535031}
+    m_Duration: 1.0666666666666695
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -2886270208831613708}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: ObjectControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-2404763375375538997
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b7f64b788d5bc478301e5c8d19dc10, type: 3}
+  m_Name: Spine Bone Control Track (3)
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 2.2
+    m_ClipIn: 0
+    m_Asset: {fileID: -4593923461595529241}
+    m_Duration: 0.43333333333333046
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -2404763375375538997}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  - m_Version: 1
+    m_Start: 2.6333333333333306
+    m_ClipIn: 0
+    m_Asset: {fileID: 2693447532425084679}
+    m_Duration: 0.4166666666666692
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -2404763375375538997}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-2116033351747319507
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac2aa3a1810c7f0429d680a0a965030f, type: 3}
+  m_Name: Cinemachine Control Track
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 1.6499999999999995
+    m_ClipIn: 0
+    m_Asset: {fileID: -757360977835311239}
+    m_Duration: 1.4
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -2116033351747319507}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: CinemachineControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-1551012522086629094
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b7f64b788d5bc478301e5c8d19dc10, type: 3}
+  m_Name: Spine Bone Control Track (4)
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 1.6499999999999995
+    m_ClipIn: 0
+    m_Asset: {fileID: -3968161337572750009}
+    m_Duration: 1.5166666666666684
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: -1551012522086629094}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &-757360977835311239
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05bd23b20f0cae4458c043c034c8c8c2, type: 3}
+  m_Name: CinemachineControlClip(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetMultiType: 0
+    targetIndex: 0
+    targetType: 1
+    CameraIndex: 0
+    cameraType: 2
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+    MovedPosition: {x: 0, y: 0, z: 0}
+    MovedRotation: {x: 0, y: 0, z: 0}
+    fixedPosFlag:
+      x: 0
+      y: 0
+      z: 0
+    cinemachineVirtualCameraProperty:
+      m_LookAt: {fileID: 0}
+      m_Follow: {fileID: 0}
+      m_Lens:
+        FieldOfView: 67
+        OrthographicSize: 5.02
+        NearClipPlane: 0.27
+        FarClipPlane: 200
+        Dutch: 0
+        ModeOverride: 0
+        LensShift: {x: 0, y: 0}
+        GateFit: 0
+        m_SensorSize: {x: 0, y: 0}
+      m_Transitions:
+        m_BlendHint: 0
+        m_InheritPosition: 0
+        m_OnCameraLive:
+          m_PersistentCalls:
+            m_Calls: []
+      m_Priority: 11
+      body: 1
+      cinemachine3rdPersonFollow:
+        Damping: {x: 0, y: 0, z: -138.08}
+        DampingFromCollision: 0
+        CameraRadius: 0
+        IgnoreTag: 
+        CameraCollisionFilter:
+          serializedVersion: 2
+          m_Bits: 0
+        DampingIntoCollision: 0
+        CameraSide: 0
+        VerticalArmLength: 0
+        ShoulderOffset: {x: 0, y: 0, z: -71.4}
+        CameraDistance: 0
+      cinemachineFramingTransposer:
+        m_TrackedObjectOffset: {x: 0, y: 0, z: -113.97}
+        m_MaximumOrthoSize: 0
+        m_MinimumOrthoSize: 0
+        m_MaximumFOV: 0
+        m_MinimumFOV: 0
+        m_MaximumDistance: 0
+        m_MinimumDistance: 0
+        m_MaxDollyOut: 0
+        m_MaxDollyIn: 0
+        m_AdjustmentMode: 0
+        m_GroupFramingMode: 0
+        m_CenterOnActivate: 0
+        m_BiasY: 0
+        m_BiasX: 0
+        m_SoftZoneHeight: 0
+        m_GroupFramingSize: 0
+        m_UnlimitedSoftZone: 0
+        m_SoftZoneWidth: 0
+        m_LookaheadSmoothing: 0
+        m_LookaheadIgnoreY: 0
+        m_XDamping: 0
+        m_YDamping: 0
+        m_ZDamping: 0
+        m_TargetMovementOnly: 0
+        m_LookaheadTime: 0
+        m_ScreenY: 0.5
+        m_CameraDistance: 0
+        m_DeadZoneWidth: 0
+        m_DeadZoneHeight: 0
+        m_DeadZoneDepth: 0
+        m_ScreenX: 0.5
+      aim: 1
+      cinemachineComposer:
+        m_TrackedObjectOffset: {x: 0, y: 0, z: 0}
+        m_CenterOnActivate: 0
+        m_BiasY: 0
+        m_SoftZoneHeight: 0
+        m_SoftZoneWidth: 0
+        m_DeadZoneHeight: 0
+        m_DeadZoneWidth: 0
+        m_BiasX: 0
+        m_ScreenX: 0
+        m_VerticalDamping: 0
+        m_HorizontalDamping: 0
+        m_LookaheadIgnoreY: 0
+        m_LookaheadSmoothing: 0
+        m_LookaheadTime: 0
+        m_ScreenY: 0
+    cinemachineBrainParamater:
+      m_IgnoreTimeScale: 0
+      m_UpdateMethod: 2
+      m_BlendUpdateMethod: 1
+      m_DefaultBlend:
+        m_Style: 1
+        m_Time: 0.5
+        m_CustomCurve:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      m_CustomBlends: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfda56da833e2384a9677cd3c976a436, type: 3}
+  m_Name: SKILL
+  m_EditorClassIdentifier: 
+  m_Version: 0
+  m_Tracks:
+  - {fileID: -8258025702219922164}
+  - {fileID: -2886270208831613708}
+  - {fileID: -7493232545173529037}
+  - {fileID: -2116033351747319507}
+  - {fileID: -3373716950343267774}
+  - {fileID: 5945301354480082888}
+  - {fileID: -2910334974608680119}
+  - {fileID: 3781436669956129229}
+  - {fileID: 1955553926073980852}
+  - {fileID: -2404763375375538997}
+  - {fileID: -1551012522086629094}
+  - {fileID: -5133483710848145212}
+  - {fileID: -5869332329219465802}
+  m_FixedDuration: 0
+  m_EditorSettings:
+    m_Framerate: 30
+    m_ScenePreview: 1
+  m_DurationMode: 0
+  m_MarkerTrack: {fileID: 0}
+--- !u!114 &1955553926073980852
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b7f64b788d5bc478301e5c8d19dc10, type: 3}
+  m_Name: Spine Bone Control Track (2)
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 2.2
+    m_ClipIn: 0
+    m_Asset: {fileID: -7528498817893773217}
+    m_Duration: 0.43333333333333046
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 1955553926073980852}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  - m_Version: 1
+    m_Start: 2.6333333333333306
+    m_ClipIn: 0
+    m_Asset: {fileID: 8810671452269739657}
+    m_Duration: 0.4166666666666692
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 1955553926073980852}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &2693447532425084679
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)(Clone)(Clone)(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 0
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/123
+    controlParamater:
+      Position: {x: 0, y: 50000, z: -0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 3.2, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 0
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs: []
+--- !u!114 &3781436669956129229
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b7f64b788d5bc478301e5c8d19dc10, type: 3}
+  m_Name: Spine Bone Control Track (1)
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips:
+  - m_Version: 1
+    m_Start: 1.4833333333333334
+    m_ClipIn: 0
+    m_Asset: {fileID: -8539741096706777648}
+    m_Duration: 1.499999999999999
+    m_TimeScale: 1
+    m_ParentTrack: {fileID: 3781436669956129229}
+    m_EaseInDuration: 0
+    m_EaseOutDuration: 0
+    m_BlendInDuration: 0
+    m_BlendOutDuration: 0
+    m_MixInCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_MixOutCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    m_BlendInCurveMode: 0
+    m_BlendOutCurveMode: 0
+    m_ExposedParameterNames: []
+    m_AnimationCurves: {fileID: 0}
+    m_Recordable: 0
+    m_PostExtrapolationMode: 0
+    m_PreExtrapolationMode: 0
+    m_PostExtrapolationTime: 0
+    m_PreExtrapolationTime: 0
+    m_DisplayName: SpineBoneControlClip
+  m_Markers:
+    m_Objects: []
+--- !u!114 &4728883219058520695
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b04df8f21c46b4842921a6f914cf0403, type: 3}
+  m_Name: UiControlClip
+  m_EditorClassIdentifier: 
+  template:
+    PlayId: 0
+    Prefab: {fileID: 0}
+    cutin: {fileID: 0}
+    cutinData:
+      CharaImage: {fileID: 0}
+      CharaPos: {x: 0, y: 0}
+      Back: {fileID: 0}
+      SkillName: {fileID: 0}
+    uiType: 0
+--- !u!114 &5945301354480082888
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12f042c13b108c542ac82e6f52bbc8c3, type: 3}
+  m_Name: Spine Control Track (1)
+  m_EditorClassIdentifier: 
+  m_Version: 3
+  m_AnimClip: {fileID: 0}
+  m_Locked: 0
+  m_Muted: 0
+  m_CustomPlayableFullTypename: 
+  m_Curves: {fileID: 0}
+  m_Parent: {fileID: 11400000}
+  m_Children: []
+  m_Clips: []
+  m_Markers:
+    m_Objects: []
+--- !u!114 &6269258565274218225
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 1
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/70
+    controlParamater:
+      Position: {x: 0, y: 7.5, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 3.2, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 2
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs:
+    - {fileID: 0}
+--- !u!114 &7561664485319263058
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 816a882b9e9d7284eba969257fab832c, type: 3}
+  m_Name: SpineControlClip(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    animationName: 1
+    execAnimationLoop: 0
+    afterAnimationName: 1
+    execAfterAnimationLoop: 1
+    moveTargetType: 0
+    FlipX: 0
+--- !u!114 &8810671452269739657
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0f4b60318c3e24fa1ad85015a9febc, type: 3}
+  m_Name: SpineBoneControlClip(Clone)(Clone)(Clone)(Clone)
+  m_EditorClassIdentifier: 
+  template:
+    targetType: 0
+    controlType: 0
+    isLoop: 0
+    targetController: {fileID: 0}
+    animationReference: {fileID: 0}
+    playType: 0
+    animationReferenceAssetName: 
+    controlBoneName: root/111
+    controlParamater:
+      Position: {x: 0, y: 50000, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      MovedPosition: {x: 0, y: 3.2, z: 0}
+      MovedRotation: {x: 0, y: 0, z: 0}
+      DefaultPositionFlag: 0
+    targetBone: {fileID: 0}
+    defPos: {x: 0, y: 0, z: 0}
+    moveTargetType: 0
+    moveTargetTypeIndex: 0
+    multiType: 0
+    moveTargetObjs: []

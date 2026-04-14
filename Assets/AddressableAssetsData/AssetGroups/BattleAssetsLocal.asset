@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BattleAssetsLocal
+  m_EditorClassIdentifier: 
+  m_GroupName: BattleAssetsLocal
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 666a06570c16d584b9b77d4547ec42b5
+  m_SerializeEntries:
+  - m_GUID: 6f5fe16c40b7c5c4abecc578146557de
+    m_Address: Assets/DMM4/SpineData/002_raira
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d7ab53561d05a2449976e4a873f463e8
+    m_Address: Assets/DMM4/SpineData/SD_E001_akuma
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 2cb8c5dcaca6c914d8a3b2e6123e16ea
+    m_Address: Assets/DMM4/SpineData/SD_E002_mandoragora
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 0d4e17364bd5b864388cb65c9189c408
+    m_Address: Assets/DMM4/TimelineEffectProduction/TimelineDatas
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e2f2442199b7a8c429fe34f725d7ba55
+    m_Address: SD_002_raira
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SkeletonDataAsset
+  - m_GUID: e4a32da576646634ea26139208b0e856
+    m_Address: SD_E001_akuma
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SkeletonDataAsset
+  - m_GUID: afbd26f83024f384da5533ad99e821c2
+    m_Address: SD_E002_mandoragora
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SkeletonDataAsset
+  - m_GUID: 40bace8f877fe1c40a3fcc771a6bcdaa
+    m_Address: ATTACK
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_001_ket
+  - m_GUID: d9e300086f6eb2c4db8b21d10557c775
+    m_Address: TestCreate
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_001_ket
+  - m_GUID: fe71eb27ab0dcd74a9f63034faa845b1
+    m_Address: ATTACK
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_002_raira
+  - m_GUID: cbd8be5a7d26eba4190bd00fabe256c1
+    m_Address: test
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_002_raira
+  - m_GUID: 6b0b74058ecd3024e9e384b7ebb377ae
+    m_Address: test
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_E001_akuma
+  - m_GUID: 19eb429379101a04395e6f00cea0689a
+    m_Address: test
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_E002_mandoragora
+  - m_GUID: 97744c4633209be4cbe1eb3b4eaf059f
+    m_Address: test2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_E002_mandoragora
+  - m_GUID: 4fa513fc1113ed24b931102f144036c5
+    m_Address: test2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_002_raira
+  - m_GUID: a6033e8dcc004cc4fb9b9aa560bae12c
+    m_Address: testUI
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_001_ket
+  - m_GUID: 2763e94bf15b0444088de9d8e1581ac3
+    m_Address: SD_001_ket
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SkeletonDataAsset
+  - m_GUID: f18344df3ffa8a349ae6f089b0f2ef1e
+    m_Address: Assets/DMM4/SpineData/001_ket
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 79421e89d4d2d2e4d8c16971ac6e9c4c
+    m_Address: ACTIVE-001
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_001_ket
+  - m_GUID: 6e62cf4798751984cae54dc8473f8ff0
+    m_Address: HIDDEN-001
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_001_ket
+  - m_GUID: fda95474ae923ed47b694d3659cd4d8a
+    m_Address: HIDDEN2-001
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_001_ket
+  - m_GUID: 81270b9e47e44324395c409c7927960d
+    m_Address: SD_001_ket_PlayData
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SpinePlayData
+  - m_GUID: d504cce383bfc2f429793f7fdc53e004
+    m_Address: SKILL
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SD_001_ket
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: de0d1db185910094f9c23e43d22b6889, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bf19951b34c7af4469cf4a4770ae2f29, type: 2}
+    - {fileID: 11400000, guid: 5a752c3a185c5214c839aefc78aaab7e, type: 2}

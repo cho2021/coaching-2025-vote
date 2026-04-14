@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CommonPartsSpriteAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 694057842809a804380b9c19d5029a15, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: a6a43e00c66ec8c47b7c54fb2683ffa6, type: 3}
+  - {fileID: 21300000, guid: 3dd6cb906b86df74eb72f23224e4a10e, type: 3}
+  - {fileID: 21300000, guid: e78f7861da9fb41458cd201672a34dd6, type: 3}
+  - {fileID: 21300000, guid: d23999b1185ae8e4b88b95ac28a39254, type: 3}
+  - {fileID: 21300000, guid: 4ff44952635dec447ba1c65fbc5debf8, type: 3}
+  - {fileID: 21300000, guid: fe2ff2f283649304b95fb1a82a5cdb32, type: 3}
+  - {fileID: 21300000, guid: 1e387ac30626267418ce5c45c560f7a0, type: 3}
+  - {fileID: 21300000, guid: d410d86453280774b94d74d5f0e76568, type: 3}
+  - {fileID: 21300000, guid: b72759c4736ce064bad26469caa16877, type: 3}
+  - {fileID: 21300000, guid: 409738465be2a85488788523c4c022c7, type: 3}
+  - {fileID: 21300000, guid: b1146d56ef608974991ceb99829c5e40, type: 3}
+  - {fileID: 21300000, guid: 49d31aa758e603a4c99f73fe3a4d2182, type: 3}
+  - {fileID: 21300000, guid: 70d53d289fc2cf94db81bbe96b37a091, type: 3}
+  - {fileID: 21300000, guid: 6dd44f38d45f8d640b8d4d5b7bbc9259, type: 3}
+  - {fileID: 21300000, guid: cfdef878787ab4e41bc4f9b2cb77aefd, type: 3}
+  - {fileID: 21300000, guid: 8031cea8d18823e41ac82d15789a9c50, type: 3}
+  - {fileID: 21300000, guid: c2e8ea39075ee3247a82a01da80406cc, type: 3}
+  - {fileID: 21300000, guid: 59377c59ba0b81740be95e2034f30133, type: 3}
+  - {fileID: 21300000, guid: 277730c95e208e140ad56cf337ae8992, type: 3}
+  - {fileID: 21300000, guid: afcda71a6af257e40a725d2d24ab2d17, type: 3}
+  - {fileID: 21300000, guid: 38fbc64a002b35c40acd63395edd04ae, type: 3}
+  - {fileID: 21300000, guid: ea89615a666ec5f4788c791565fbc389, type: 3}
+  - {fileID: 21300000, guid: 672a8b8ae6c49fd45a105f6982724eff, type: 3}
+  - {fileID: 21300000, guid: 18f7e1ba101138244a02d37e7327b472, type: 3}
+  - {fileID: 21300000, guid: fa1c23ea923ff7e4094cec179ea32e96, type: 3}
+  - {fileID: 21300000, guid: 21a0fd1b82129a146b480a98bb1ae5e5, type: 3}
+  - {fileID: 21300000, guid: b399422b674b8e74881a6c428e79b9f0, type: 3}
+  - {fileID: 21300000, guid: bef7b93bb13533d41a27d69cbc28b62e, type: 3}
+  - {fileID: 21300000, guid: 691dff8b72451bd4c8a327bd4c80576d, type: 3}
+  - {fileID: 21300000, guid: a108fbfb6f2f7934a934186addcb6f96, type: 3}
+  - {fileID: 21300000, guid: 90ac6edcca12b2b498074b891f681e9f, type: 3}
+  - {fileID: 21300000, guid: e01543ed074cb424c828d0ec406816f6, type: 3}
+  - {fileID: 21300000, guid: 25287eedbfcb5554f9922dd2e8a89a57, type: 3}
+  - {fileID: 21300000, guid: 2cc7d8ffad1545443b5ba98e63dba23e, type: 3}
+  - {fileID: 21300000, guid: 28fadbff3ecfacd4c9862e87bdd2b243, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - button3
+  - tab_on
+  - line1
+  - checkbox_on
+  - radiobutton_on
+  - bottun_minus
+  - textbox
+  - bottun_info
+  - scrollbox
+  - window_title
+  - line2
+  - radiobutton_off
+  - pulldown_icon
+  - tab_off
+  - bottun_plus
+  - scrollbar
+  - window2
+  - taxtbase2
+  - textbox_icon
+  - button1
+  - button2
+  - bottun_s
+  - pulldown_on
+  - window_title2
+  - checkbox_off
+  - bottun_s2
+  - window1
+  - togglebutton_off
+  - blackout
+  - togglebutton_on
+  - bottun_help
+  - button4
+  - pulldown_line
+  - taxtbase
+  - window3
+  m_RenderDataMap: {}
+  m_Tag: CommonPartsSpriteAtlas
+  m_IsVariant: 0

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecc8a213f624e3f4a9ab332d9a63f60b, type: 3}
+  m_Name: Hero1SkillSet1
+  m_EditorClassIdentifier: 
+  id:
+    currentCryptoKey: 1266534823
+    hiddenValue: 1266534822
+    fakeValue: 1
+    fakeValueActive: 1
+    inited: 1
+  icon: 
+  skillName: 
+  description: 
+  extraDescription: 
+  skillSetType:
+    currentCryptoKey: 1038074681
+    hiddenValue: 1038074681
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  cd:
+    currentCryptoKey: 1262842506
+    hiddenValue: 1262842506
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  cdCount:
+    currentCryptoKey: 1639219023
+    hiddenValue: 1639219023
+    fakeValue: 0
+    fakeValueActive: 1
+    inited: 1
+  costType:
+    currentCryptoKey: 1037552751
+    hiddenValue: 1037552751
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  costValue:
+    currentCryptoKey: 1174812900
+    hiddenValue: 1174812900
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skills:
+  - {fileID: 11400000, guid: 5d35263738a24424aa03993c2a5f6cb1, type: 2}
+  - {fileID: 11400000, guid: 078bb4d0d6dd7074488ddb7ced3c2df5, type: 2}

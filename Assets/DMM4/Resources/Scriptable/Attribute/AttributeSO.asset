@@ -1,0 +1,634 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea0c448e19bef5d4d8a0e68ca71f9858, type: 3}
+  m_Name: AttributeSO
+  m_EditorClassIdentifier: 
+  attributeArmorTypeList:
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 1412492754
+      hiddenValue: 1810739410
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1684870379
+      hiddenValue: 1528098283
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1760511051
+      hiddenValue: 1464102731
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1047154519
+      hiddenValue: 22014551
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2000689991
+      hiddenValue: 1209778247
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1416315659
+      hiddenValue: 1799613195
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 1826337274
+      hiddenValue: 1404132346
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1645694830
+      hiddenValue: 1565497198
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1625760126
+      hiddenValue: 1596024702
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2104249465
+      hiddenValue: 1112337529
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1999001353
+      hiddenValue: 1213703689
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1571024344
+      hiddenValue: 1659708376
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 1459605407
+      hiddenValue: 1775206303
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1888472125
+      hiddenValue: 1338773309
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1590137645
+      hiddenValue: 1637041965
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1601417523
+      hiddenValue: 1622274867
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2033011798
+      hiddenValue: 1179430230
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1945380718
+      hiddenValue: 1277654126
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 1662438078
+      hiddenValue: 1556780734
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2011226761
+      hiddenValue: 1222795401
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1342377055
+      hiddenValue: 1863091039
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1497436779
+      hiddenValue: 1712505195
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1221401782
+      hiddenValue: 1998343606
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1345274053
+      hiddenValue: 1866510277
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 1175013988
+      hiddenValue: 2034927972
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1161285906
+      hiddenValue: 2060564242
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1010915303
+      hiddenValue: 56082919
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1361116176
+      hiddenValue: 1862049808
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1366900748
+      hiddenValue: 1849751820
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1290652725
+      hiddenValue: 1942777141
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 1696814139
+      hiddenValue: 1515496251
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1814806469
+      hiddenValue: 1405070277
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1387926020
+      hiddenValue: 1829911044
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1842018489
+      hiddenValue: 1392003769
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2046056504
+      hiddenValue: 1180202040
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1075918344
+      hiddenValue: 2134286600
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 2096859165
+      hiddenValue: 1133017885
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1932549662
+      hiddenValue: 1281273886
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1228910735
+      hiddenValue: 1991294863
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1445436806
+      hiddenValue: 1771939718
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1632355972
+      hiddenValue: 1590086532
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2026607877
+      hiddenValue: 1200966405
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 1295179763
+      hiddenValue: 1927262963
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1264046112
+      hiddenValue: 1959843616
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1883407339
+      hiddenValue: 1334035179
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1638465973
+      hiddenValue: 1577134517
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1819634850
+      hiddenValue: 1399649698
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1616684807
+      hiddenValue: 1604836359
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  - name: "\u9632\u5FA1\u5C5E\u6027"
+    modifiers:
+    - migratedVersion: 
+      currentCryptoKey: 2071449046
+      hiddenValue: 1154349014
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2033802999
+      hiddenValue: 1180613111
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 2083392707
+      hiddenValue: 1124904643
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1270148927
+      hiddenValue: 1961833535
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1470174374
+      hiddenValue: 1746149798
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+    - migratedVersion: 
+      currentCryptoKey: 1297344665
+      hiddenValue: 1927861145
+      hiddenValueOldByte4:
+        b1: 0
+        b2: 0
+        b3: 0
+        b4: 0
+      fakeValue: 1
+      fakeValueActive: 1
+      inited: 1
+  attributeDamageTypeList:
+  - name: "\u653B\u6483\u5C5E\u6027"
+  - name: "\u653B\u6483\u5C5E\u6027"
+  - name: "\u653B\u6483\u5C5E\u6027"
+  - name: "\u653B\u6483\u5C5E\u6027"
+  - name: "\u653B\u6483\u5C5E\u6027"
+  - name: "\u653B\u6483\u5C5E\u6027"

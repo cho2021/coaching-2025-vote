@@ -1,0 +1,20 @@
+{
+    "objectJsonMap": {
+        "keys": [
+            "Naninovel.CameraManager+Settings, Elringus.Naninovel.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "Naninovel.LocalizationManager+Settings, Elringus.Naninovel.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "Naninovel.ScriptPlayer+Settings, Elringus.Naninovel.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "Naninovel.TextPrinterManager+Settings, Elringus.Naninovel.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "Naninovel.AudioManager+Settings, Elringus.Naninovel.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "Naninovel.UIManager+Settings, Elringus.Naninovel.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        ],
+        "values": [
+            "{\"QualityLevel\":0}",
+            "{\"SelectedLocale\":\"\"}",
+            "{\"SkipMode\":1}",
+            "{\"BaseRevealSpeed\":0.5172743797302246,\"BaseAutoDelay\":0.46114346385002139}",
+            "{\"MasterVolume\":1.0,\"BgmVolume\":0.724958598613739,\"SfxVolume\":0.7698633074760437,\"VoiceVolume\":0.12585677206516267,\"VoiceLocale\":\"\",\"AuthorVolume\":[]}",
+            "{\"FontName\":\"\",\"FontSize\":-1}"
+        ]
+    }
+}

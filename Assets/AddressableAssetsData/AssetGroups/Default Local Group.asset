@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 5d45543ce6f20fa488bf401eec583030
+  m_SerializeEntries:
+  - m_GUID: bbf6c6952b6c75e478f5923c14acf514
+    m_Address: Assets/VFX_Klaus/Shaders
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: de3d06bde6b74444d98a2681cae28ad2
+    m_Address: Assets/GabrielAguiarProductions/Unique_Projectiles_Volume_3/Shaders
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e0673b497836d2140872b7f9300b3f0b
+    m_Address: Assets/Hovl Studio/Render Pipelines support/Shaders
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 27fc30cb6fd74064fa3c8663818a7bd4
+    m_Address: Hyper Casual FX
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3bde47a8b38968b4886ba793f92ee28c
+    m_Address: Assets/Hovl Studio/Toon projectiles/Prefabs
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 0f1c0b3b871823c4d86f158ad1a21797
+    m_Address: Assets/GabrielAguiarProductions/Unique_Projectiles_Volume_3/Prefabs/Hits
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 39754ea955a43ec42be2aabfc511ea31
+    m_Address: Assets/GabrielAguiarProductions/Unique_Projectiles_Volume_3/Prefabs/Muzzle
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3229ee7481df0214c93d0c65a992b937
+    m_Address: Assets/GabrielAguiarProductions/Unique_Projectiles_Volume_3/Prefabs/Projectiles
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: de0d1db185910094f9c23e43d22b6889, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: df9d3e64ab74ce14cb40a092af9c5606, type: 2}
+    - {fileID: 11400000, guid: 2e191ed141468894b9b11dfa6cc257bd, type: 2}

@@ -1,0 +1,6 @@
+teburi_effect.png
+size:256,256
+filter:Linear,Linear
+pma:true
+teburi
+bounds:0,0,191,204

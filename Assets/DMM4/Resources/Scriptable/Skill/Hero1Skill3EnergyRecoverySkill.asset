@@ -1,0 +1,162 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b0148428d7d89b409c94fa7d0dd37ba, type: 3}
+  m_Name: Hero1Skill3EnergyRecoverySkill
+  m_EditorClassIdentifier: 
+  skillType:
+    currentCryptoKey: 2010795596
+    hiddenValue: 2010795596
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferType1:
+    currentCryptoKey: 1569494598
+    hiddenValue: 1569494606
+    fakeValue: 8
+    fakeValueActive: 1
+    inited: 1
+  skillReferValue1:
+    migratedVersion: 
+    currentCryptoKey: 1475444800
+    hiddenValue: 1770025280
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0.25
+    fakeValueActive: 1
+    inited: 1
+  skillReferType2:
+    currentCryptoKey: 1065205679
+    hiddenValue: 1065205679
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferValue2:
+    migratedVersion: 
+    currentCryptoKey: 1077052101
+    hiddenValue: 1082274501
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferType3:
+    currentCryptoKey: 1430605402
+    hiddenValue: 1430605402
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferValue3:
+    migratedVersion: 
+    currentCryptoKey: 1508606703
+    hiddenValue: 1501752303
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  triggerType:
+    currentCryptoKey: 1979620609
+    hiddenValue: 1979620609
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  triggerCalc:
+    currentCryptoKey: 2029667288
+    hiddenValue: 2029667288
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  triggerValue:
+    currentCryptoKey: 1453025343
+    hiddenValue: 1453025343
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  targetType:
+    currentCryptoKey: 2006081690
+    hiddenValue: 2006081688
+    fakeValue: 2
+    fakeValueActive: 1
+    inited: 1
+  skillRange:
+  - currentCryptoKey: 1270105209
+    hiddenValue:
+      x: 1270105209
+      y: 1270105209
+    fakeValue: {x: 0, y: 0}
+    fakeValueActive: 0
+    inited: 1
+  - currentCryptoKey: 1941774172
+    hiddenValue:
+      x: 1941774173
+      y: 1941774172
+    fakeValue: {x: 1, y: 0}
+    fakeValueActive: 1
+    inited: 1
+  - currentCryptoKey: 1682334860
+    hiddenValue:
+      x: 1682334861
+      y: -1682334861
+    fakeValue: {x: 1, y: -1}
+    fakeValueActive: 1
+    inited: 1
+  - currentCryptoKey: 1742106057
+    hiddenValue:
+      x: 1742106057
+      y: -1742106058
+    fakeValue: {x: 0, y: -1}
+    fakeValueActive: 1
+    inited: 1
+  - currentCryptoKey: 1472256832
+    hiddenValue:
+      x: -1472256833
+      y: -1472256833
+    fakeValue: {x: -1, y: -1}
+    fakeValueActive: 1
+    inited: 1
+  - currentCryptoKey: 1024503192
+    hiddenValue:
+      x: -1024503193
+      y: 1024503192
+    fakeValue: {x: -1, y: 0}
+    fakeValueActive: 1
+    inited: 1
+  - currentCryptoKey: 2021461292
+    hiddenValue:
+      x: -2021461293
+      y: 2021461293
+    fakeValue: {x: -1, y: 1}
+    fakeValueActive: 1
+    inited: 1
+  - currentCryptoKey: 1047183135
+    hiddenValue:
+      x: 1047183135
+      y: 1047183134
+    fakeValue: {x: 0, y: 1}
+    fakeValueActive: 1
+    inited: 1
+  - currentCryptoKey: 1760853741
+    hiddenValue:
+      x: 1760853740
+      y: 1760853740
+    fakeValue: {x: 1, y: 1}
+    fakeValueActive: 1
+    inited: 1

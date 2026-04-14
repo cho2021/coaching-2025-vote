@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<properties>
+    <gameName>りりあん</gameName>
+
+    <!-- サービス環境 -->
+    <!-- !!!!!ミドガRのデータを仮で入れてます!!!!! -->
+    <appId>605537</appId>
+    <consumerKey>08ruDphktoQULfW1</consumerKey>
+    <consumerSecret>N@xs-CxaPdqgQH=FFo2=F#f2i3KZ9vPD</consumerSecret>
+
+    <!-- サンドボックス環境 -->
+    <appIdSandbox>685338</appIdSandbox>
+    <consumerKeySandbox>qIpRNM306npdGTeG</consumerKeySandbox>
+    <consumerSecretSandbox>DZmY_cciXzjrsI@KdnpW5hL1x259J$B=</consumerSecretSandbox>
+
+    <!-- モード -->
+    <developmentMode>release</developmentMode>
+
+    <!-- DMMUIWidgetを使用するか否か -->
+    <isDMMUIWidget>false</isDMMUIWidget>
+
+    <!-- UIWidget色指定 -->
+    <themeColor>black</themeColor>
+
+    <!---makeRequest利用時のOAUTH_SIGNATURE_PUBLICKEYパラメータの値 -->
+    <oauthSignaturePublicKey></oauthSignaturePublicKey>
+
+    <!-- AIAD イベントID -->
+    <firstBootEventId></firstBootEventId>
+    <bootEventId></bootEventId>
+    <signUpEventId></signUpEventId>
+    <spendEventId></spendEventId>
+
+    <!-- タイムアウト時間（ミリ秒） -->
+    <webViewTimeoutValue>90000</webViewTimeoutValue>
+</properties>

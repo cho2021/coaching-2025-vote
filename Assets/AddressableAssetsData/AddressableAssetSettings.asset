@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: 5d45543ce6f20fa488bf401eec583030
+  m_CachedHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 1
+  m_BundleLocalCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 1
+  m_NonRecursiveBuilding: 1
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 500
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_ShaderBundleNaming: 0
+  m_ShaderBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: cd6496ec4e7cdca43970bc55a692b5b4
+  m_RemoteCatalogLoadPath:
+    m_Id: 5d22e7bd04856c14a9006b2744a9e55c
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: 0.0.1
+  m_GroupAssets:
+  - {fileID: 11400000, guid: d2392ef718b86f7429a1966f9c5643e3, type: 2}
+  - {fileID: 11400000, guid: 37ccc1fb1fb354045960546162ac3ef2, type: 2}
+  - {fileID: 11400000, guid: 9f99f01d1f0ff3e4385f1a84b938ff98, type: 2}
+  - {fileID: 11400000, guid: 81687937f9e3d364192a405167ecdde2, type: 2}
+  m_BuildSettings:
+    m_CompileScriptsInVirtualMode: 0
+    m_CleanupStreamingAssetsAfterBuilds: 1
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: 769dbb97a6ec9ea40a73356abf88b5bf
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: a8a6336506950a1429504ec384724c9c
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: baaa36bddab545b4885b3cbd881af13e
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: 268e1a447a670cc42a2a6b195b4c7754
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: cd6496ec4e7cdca43970bc55a692b5b4
+        m_Value: ServerData/[BuildTarget]
+      - m_Id: 5d22e7bd04856c14a9006b2744a9e55c
+        m_Value: '[DefineResourcesURL]Addressable/ishii/[BuildTarget]'
+    m_ProfileEntryNames:
+    - m_Id: a8a6336506950a1429504ec384724c9c
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: baaa36bddab545b4885b3cbd881af13e
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 268e1a447a670cc42a2a6b195b4c7754
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    - m_Id: cd6496ec4e7cdca43970bc55a692b5b4
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 5d22e7bd04856c14a9006b2744a9e55c
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+    - Audio
+    - Image
+    - Prefabs
+    - Naninovel
+    - SkeletonDataAsset
+    - Timeline
+    - Assets/DMM4/TimelineEffectProduction/TimelineDatas/SD_E002_mandoragora
+    - 001_ket
+    - 002_raira
+    - SD_E001_akuma
+    - SD_E002_mandoragora
+    - SD_002_raira
+    - SD_001_ket
+    - SpinePlayData
+    - Battle
+    - Chara
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: f8881ee72b45dbb4da2b3d805837edef, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 3
+  m_DataBuilders:
+  - {fileID: 11400000, guid: 30a4f49661d48504999122a54c034ae8, type: 2}
+  - {fileID: 11400000, guid: d1397352cd38fcc4f91c1d35598c5395, type: 2}
+  - {fileID: 11400000, guid: 59b86dbfacfc30444a802e66850320fc, type: 2}
+  - {fileID: 11400000, guid: 0cb292f42448f464b96a678550763fb7, type: 2}
+  m_ActiveProfileId: 769dbb97a6ec9ea40a73356abf88b5bf
+  m_HostingServicesManager:
+    m_HostingServiceInfos: []
+    m_Settings: {fileID: 11400000}
+    m_NextInstanceId: 0
+    m_RegisteredServiceTypeRefs: []

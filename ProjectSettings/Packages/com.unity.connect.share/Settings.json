@@ -1,0 +1,28 @@
+{
+    "m_Name": "Settings",
+    "m_Path": "ProjectSettings/Packages/com.unity.connect.share/Settings.json",
+    "m_Dictionary": {
+        "m_DictionaryValues": [
+            {
+                "type": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "firstTime",
+                "value": "{\"m_Value\":false}"
+            },
+            {
+                "type": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "autoPublish",
+                "value": "{\"m_Value\":false}"
+            },
+            {
+                "type": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "createDefaultBuildsFolder",
+                "value": "{\"m_Value\":true}"
+            },
+            {
+                "type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "buildOutputDirList",
+                "value": "{\"m_Value\":\"C:/DMM4TEST;E:/work/新しいフォルダー;D:/work/unity/dmm4_auto_build/WebGL_Dev_0_1/dmm4_build;D:/work/unity/dmm4_auto_build/WebGL_Res_0_1/dmm4_build;D:/work/unity/dmm4_auto_build/WebGL_Dev/dmm4_build;D:/work/unity/dmm4_auto_build/WebGL_Res/dmm4_build;D:/work/unity/dmm4_auto_build/WebGL_Dev;D:/work/unity/dmm4_auto_build/WebGL_Res;D:/work/unity/dmm4_1104/WebGL_Res;D:/work/unity/dmm4_1104/WebGL_Dev\"}"
+            }
+        ]
+    }
+}

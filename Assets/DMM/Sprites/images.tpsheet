@@ -1,0 +1,35 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# http://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:f27459b2685f24939e396a6c4467b5d4:b5c9403c6f6253ceb103a06ea03a6846:04c934aac445840332d84738abd675b8$
+#
+:format=40300
+:texture=images.png
+:size=1024x1024
+:pivotpoints=enabled
+:borders=disabled
+
+fukidashi_l;1;615;696;408; 0.5;0.5; 0;0;0;0
+fukidashi_r;1;205;696;408; 0.5;0.5; 0;0;0;0
+ico_community_black;69;3;72;58; 0.5;0.5; 0;0;0;0
+ico_fukidashi_black;788;410;69;63; 0.5;0.5; 0;0;0;0
+ico_gamestore_black;569;45;72;72; 0.5;0.5; 0;0;0;0
+ico_kiyaku_black;655;132;66;71; 0.5;0.5; 0;0;0;0
+ico_loading;699;759;264;264; 0.5;0.5; 0;0;0;0
+ico_mail_black;143;10;70;51; 0.5;0.5; 0;0;0;0
+ico_mygame_black;215;22;72;39; 0.5;0.5; 0;0;0;0
+ico_new;569;119;84;84; 0.5;0.5; 0;0;0;0
+ico_osusume_black;1;2;66;59; 0.5;0.5; 0;0;0;0
+ico_point_black;716;60;70;70; 0.5;0.5; 0;0;0;0
+ico_setting_black;643;46;71;71; 0.5;0.5; 0;0;0;0
+menuopen_black_alpha50;699;617;140;140; 0.5;0.5; 0;0;0;0
+menuopen_black_alpha65;841;617;140;140; 0.5;0.5; 0;0;0;0
+menuopen_black_alpha80;699;475;140;140; 0.5;0.5; 0;0;0;0
+menuopen_black_alpha90;841;475;140;140; 0.5;0.5; 0;0;0;0
+menuopen_white_alpha50;1;63;140;140; 0.5;0.5; 0;0;0;0
+menuopen_white_alpha65;143;63;140;140; 0.5;0.5; 0;0;0;0
+menuopen_white_alpha80;285;63;140;140; 0.5;0.5; 0;0;0;0
+menuopen_white_alpha90;427;63;140;140; 0.5;0.5; 0;0;0;0

@@ -1,0 +1,6 @@
+@char Doctor
+Doctor:Hello World
+Hello World
+@hide Doctor
+@resetState
+@stop

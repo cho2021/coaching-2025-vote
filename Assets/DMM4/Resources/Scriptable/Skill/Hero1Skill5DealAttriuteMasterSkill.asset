@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53b6eaa0ed1b5254b8ca01787ce378db, type: 3}
+  m_Name: Hero1Skill5DealAttriuteMasterSkill
+  m_EditorClassIdentifier: 
+  skillType:
+    currentCryptoKey: 1141776409
+    hiddenValue: 1141776409
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferType1:
+    currentCryptoKey: 2022397804
+    hiddenValue: 2022397800
+    fakeValue: 4
+    fakeValueActive: 1
+    inited: 1
+  skillReferValue1:
+    migratedVersion: 
+    currentCryptoKey: 1856888525
+    hiddenValue: 1343414528
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0.2
+    fakeValueActive: 1
+    inited: 1
+  skillReferType2:
+    currentCryptoKey: 1954366328
+    hiddenValue: 1954366328
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferValue2:
+    migratedVersion: 
+    currentCryptoKey: 1182022482
+    hiddenValue: 1178301522
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferType3:
+    currentCryptoKey: 1505960569
+    hiddenValue: 1505960569
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillReferValue3:
+    migratedVersion: 
+    currentCryptoKey: 1270494158
+    hiddenValue: 1261681358
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  triggerType:
+    currentCryptoKey: 1528625593
+    hiddenValue: 1528625595
+    fakeValue: 2
+    fakeValueActive: 1
+    inited: 1
+  triggerCalc:
+    currentCryptoKey: 1985263654
+    hiddenValue: 1985263654
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  triggerValue:
+    currentCryptoKey: 1813050595
+    hiddenValue: 1813050595
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  targetType:
+    currentCryptoKey: 1517303933
+    hiddenValue: 1517303933
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  skillRange: []

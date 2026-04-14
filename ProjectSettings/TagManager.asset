@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Hero
+  - Enemy
+  - DeadEnemy
+  - DeadHero
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - ParticleEffect
+  - ENEMY
+  - HERO
+  - GRID
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - ADV
+  - ADVUI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BgCanvas
+    uniqueID: 1603096955
+    locked: 0
+  - name: BgParticle
+    uniqueID: 1843185899
+    locked: 0
+  - name: MainCanvas
+    uniqueID: 2644713473
+    locked: 0
+  - name: MainParticle
+    uniqueID: 1964323203
+    locked: 0
+  - name: GlobalCanvas
+    uniqueID: 3024312603
+    locked: 0
+  - name: FrontCanvas
+    uniqueID: 1942343249
+    locked: 0
+  - name: FrontParticle
+    uniqueID: 1014099309
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: RuleTransition
+    uniqueID: 1652222531
+    locked: 0
+  - name: NowLoading
+    uniqueID: 3386744709
+    locked: 0
+  - name: TapEffect
+    uniqueID: 1907066133
+    locked: 0

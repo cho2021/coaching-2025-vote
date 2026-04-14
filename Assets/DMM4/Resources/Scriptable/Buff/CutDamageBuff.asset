@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 737e0c559853e1e4c8a889df32499d92, type: 3}
+  m_Name: CutDamageBuff
+  m_EditorClassIdentifier: 
+  buffId:
+    currentCryptoKey: 1824795520
+    hiddenValue: 1824795520
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  buffName:
+    currentCryptoKey: 
+    hiddenValue: 
+    cryptoKey: c40061004e006400a90087004a00
+    hiddenChars: 
+    fakeValue: 
+    fakeValueActive: 0
+    inited: 1
+  buffDescription:
+    currentCryptoKey: 
+    hiddenValue: 
+    cryptoKey: 8e009300d2002c008500d000cf00
+    hiddenChars: 
+    fakeValue: 
+    fakeValueActive: 0
+    inited: 1
+  buffIcon: {fileID: 0}
+  isDurationStacked:
+    currentCryptoKey: 225
+    hiddenValue: 84
+    fakeValue: 0
+    inited: 1
+    fakeValueActive: 0
+  isEffectStacked:
+    currentCryptoKey: 130
+    hiddenValue: 55
+    fakeValue: 0
+    inited: 1
+    fakeValueActive: 0
+  isFinished:
+    currentCryptoKey: 220
+    hiddenValue: 105
+    fakeValue: 0
+    inited: 1
+    fakeValueActive: 0
+  duration:
+    currentCryptoKey: 1180829716
+    hiddenValue: 1180829716
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  durationCount:
+    currentCryptoKey: 1484658960
+    hiddenValue: 1484658960
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  stackCount:
+    currentCryptoKey: 1369879213
+    hiddenValue: 1369879213
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  buffType: 3
+  buffReferType1:
+    currentCryptoKey: 1218005086
+    hiddenValue: 1218005086
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  buffReferValue1:
+    migratedVersion: 
+    currentCryptoKey: 1072041627
+    hiddenValue: 1057941147
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  buffReferType2:
+    currentCryptoKey: 1493944691
+    hiddenValue: 1493944691
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  buffReferValue2:
+    migratedVersion: 
+    currentCryptoKey: 1226781545
+    hiddenValue: 1228087145
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  buffReferType3:
+    currentCryptoKey: 2094755203
+    hiddenValue: 2094755203
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  buffReferValue3:
+    migratedVersion: 
+    currentCryptoKey: 1689740150
+    hiddenValue: 1684256630
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  cutDamageExecuteRate:
+    migratedVersion: 
+    currentCryptoKey: 1451454645
+    hiddenValue: 1450214325
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
+  cutDamageFactorRate:
+    migratedVersion: 
+    currentCryptoKey: 2144096087
+    hiddenValue: 2135936087
+    hiddenValueOldByte4:
+      b1: 0
+      b2: 0
+      b3: 0
+      b4: 0
+    fakeValue: 0
+    fakeValueActive: 0
+    inited: 1
